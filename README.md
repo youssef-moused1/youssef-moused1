@@ -1,11 +1,14 @@
 # Youssef Moused
 
-I'm learning back-end development with C# and .NET. I graduated in sports science and I am teaching myself programming, with the goal of working as a back-end developer.
+I'm teaching myself back-end development: C++ and C#, data structures, then databases and APIs. I write the fundamentals by hand first, so I can read, debug and change code rather than only generate it.
+
+Background: sports science graduate, now working toward a back-end developer role.
 
 ## What I'm working on now
 
-- C# and databases, following the Programming Advices roadmap by Mohamed Abu Hadhoud. I am currently on the C# course.
+- C# and .NET, after the C++ and data structures stage.
+- Next: SQL and databases, then a small API on top of them.
 
 ## Repositories
 
-- [data-structures-cpp](https://github.com/youssef-moused1/data-structures-cpp): C++ libraries and demo programs I wrote by hand as coursework: data structures (linked list, stack, queue, dynamic array) and utilities (dates, strings, input validation).
+- [data-structures-cpp](https://github.com/youssef-moused1/data-structures-cpp): C++ libraries I wrote by hand, with a demo program for each: linked list, stack, queue and dynamic array, plus date, string, random and input-validation utilities.
