@@ -8,4 +8,4 @@ I'm learning back-end development with C# and .NET. I graduated in sports scienc
 
 ## Repositories
 
-- [data-structures-cpp](https://github.com/youssef-moused1/data-structures-cpp): data structures I wrote by hand in C++ as coursework (doubly linked list, queue, stack, dynamic array).
+- [data-structures-cpp](https://github.com/youssef-moused1/data-structures-cpp): C++ libraries and demo programs I wrote by hand as coursework: data structures (linked list, stack, queue, dynamic array) and utilities (dates, strings, input validation).
